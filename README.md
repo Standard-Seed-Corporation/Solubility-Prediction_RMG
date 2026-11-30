@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/python-3.7-blue)
 ![License: MPL 2.0](https://img.shields.io/badge/license-MPL%202.0-brightgreen)
 
-**Mohammadhu Rifaydheen Sakeer**¹, **Katukoliya Gamage Anuththara Samadhi**¹, **Sashika Kalana Prabhath Kotawalagedara**¹, **Pamalka Hansani Kaldera**¹, **Damilola Samuel Bodun**¹ ², **Evan Friedmann**³, **Kevin Kimmell**⁴, **Manny Maminakis**⁵, **David Aronson**¹, **Mike Woster**¹, **Suliman Sharif**¹ \*
+**Mohammadhu Rifaydheen Sakeer**¹, **Katukoliya Gamage Anuththara Samadhi**¹, **Sashika Kalanaprabhath Kotawalagedara**¹, **Pamalka Hansani Kaldera**¹, **Damilola Samuel Bodun**¹ ², **Evan Friedmann**³, **Kevin Kimmell**⁴, **Manny Maminakis**⁵, **David Aronson**¹, **Mike Woster**¹, **Suliman Sharif**¹ \*
 
 ¹ Standard Seed Corporation, Smyrna, DE, USA  
 ² Université Paris Cité, France  
@@ -236,7 +236,7 @@ Predictions are model estimates. Accuracy is best for molecules similar to the t
 
 If you use this pipeline or its results, please cite this work:
 
-> Sakeer, M. R.; Samadhi, K. G. A.; Kotawalagedara, S. K. P.; Kaldera, P. H.; Bodun, D. S.; Friedmann, E.; Kimmell, K.; Maminakis, M.; Aronson, D.; Woster, M.; Sharif, S. Automated Computational Screening of Temperature-Dependent Cannabinoid Solubility in Industrially Relevant Processing Solvents and Lipid Carrier Oils. *Manuscript in preparation*, 2026.
+> Sakeer, M. R.; Samadhi, K. G. A.; Kotawalagedara, S. K.; Kaldera, P. H.; Bodun, D. S.; Friedmann, E.; Kimmell, K.; Maminakis, M.; Aronson, D.; Woster, M.; Sharif, S. Automated Computational Screening of Temperature-Dependent Cannabinoid Solubility in Industrially Relevant Processing Solvents and Lipid Carrier Oils. *Manuscript in preparation*, 2026.
 
 and the underlying solubility method:
 
